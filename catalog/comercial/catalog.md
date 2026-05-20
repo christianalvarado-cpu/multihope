@@ -309,6 +309,7 @@ ORDER BY pct_rotacion DESC;
 | **Precio catálogo**  | `products.precio_unitario` — precio oficial del producto.                                       |
 | **Precio de venta**  | `sales.precio_unitario` — precio efectivamente cobrado, puede incluir descuentos.               |
 | **_loadtime**        | Timestamp de carga ETL. Presente en todas las tablas. No representa fechas de negocio.         |
+| **Margen por producto** | Diferencia entre `products.precio_unitario` y `sales.precio_unitario`. Indica el descuento aplicado por sucursal2. |
 
 ---
 
@@ -320,3 +321,4 @@ ORDER BY pct_rotacion DESC;
 | `products`  | 5     | Carga única 2025-06-26        | Precios entre $7.85 y $17.50               |
 | `sales`     | 100   | 2025-05-27 → 2025-06-25      | 100 facturas, 5 productos, 10 clientes      |
 | `shops`     | 3     | Carga única 2025-06-26        | Quito, Guayaquil, Cuenca (Ecuador)          |
+
